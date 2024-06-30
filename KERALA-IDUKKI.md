@@ -7,3 +7,4 @@ What with its reputation preceding it, Munnar, at first, seems a bit of a letdow
 
 Here, in the evenings with a frigid wind brushing your cheeks, you can almost reach out and touch the brilliant thunderheads in every direction, fleece white, and gunmetal gray. Then without warning, they rise hundreds of feet into the air, billowing up majestically like flamenco dancers rising out of a deep curtsy.
 More details please visit our page  [idukki](https://cabinkerala.com/idukki/)
+[Kerala Tempo Rental]( https://cabinkerala.com/car/17-seat-traveller/)
