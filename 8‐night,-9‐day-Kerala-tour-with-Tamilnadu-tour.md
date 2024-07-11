@@ -57,7 +57,9 @@ SUVs:
 
 Perfect for larger groups and those needing more luggage space.
 Examples:[ertiga](https://cabinkerala.com/car/ertiga/)
+
  [innova](https://cabinkerala.com/car/innova/) 
+
 [innova crysta](https://cabinkerala.com/car/innova-crysta/).
 
 
@@ -65,7 +67,16 @@ Examples:[ertiga](https://cabinkerala.com/car/ertiga/)
 
 Best for group travel and tours.
 
-Options:[8 seater tempo traveller ](https://cabinkerala.com/car/tempo-traveller-8-ac/ ) ,[10 Seater ultra Luxury tempo traveller](https://cabinkerala.com/car/10-seater-tempo-traveller/), [12 seater fixed glass luxury tempo traveller ](https://keralatemporental.com/), and [17 Seater Luxury tempo traveller ](https://cabinkerala.com/car/17-seat-traveller/) - [26 seater big bus tempo traveller](https://cabinkerala.com/car/tempo-traveller-26-seater-for-rent/ )
+Options:
+[8 seater tempo traveller ](https://cabinkerala.com/car/tempo-traveller-8-ac/ )
+
+ ,[10 Seater ultra Luxury tempo traveller](https://cabinkerala.com/car/10-seater-tempo-traveller/), 
+
+[12 seater fixed glass luxury tempo traveller ](https://keralatemporental.com/),
+
+ and [17 Seater Luxury tempo traveller ](https://cabinkerala.com/car/17-seat-traveller/) -
+ 
+[26 seater big bus tempo traveller](https://cabinkerala.com/car/tempo-traveller-26-seater-for-rent/ )
 
 [More destinations](https://www.sarathyrentals.com/destinations )
 
